@@ -1,0 +1,124 @@
+
+
+.giohang-title {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.giohang-title h2 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.giohang-container {
+    width: 900px;
+    margin: 25px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.giohang-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+    gap: 20px;
+}
+
+.giohang-item:last-child {
+    border-bottom: none;
+}
+
+.giohang-item img {
+    width: 120px;
+    height: 120px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.info {
+    flex: 1;
+}
+
+.info h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.price {
+    color: #d9534f;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.soluong {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.soluong button {
+    width: 28px;
+    height: 28px;
+    background: #eee;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.xoa {
+    color: red;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.thanhtoan {
+    width: 350px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.thanhtoan h3 {
+    text-align: center;
+}
+
+.thanhtoan p {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+.thanhtoan .tongtien {
+    font-size: 18px;
+    margin-top: 15px;
+    font-weight: 700;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.checkout {
+    padding: 10px 25px;
+    background: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cancel {
+    padding: 10px 25px;
+    background: #ccc;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
